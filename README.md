@@ -1,29 +1,43 @@
 <div align="center">
 
-<h1>Hi, I'm Vaishnav K K 👋</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&pause=1000&color=4DD8E8&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Graduate;Problem+Solver;Continuous+Learner" alt="Typing SVG" />
+<img src="assets/header.svg" alt="Vaishnav K K — M.Tech, AI & Software Engineering, CUSAT" width="100%" />
 
 </div>
 
----
+<br />
 
-### 👤 About Me
+I'm an M.Tech student in AI & Software Engineering at CUSAT, with a B.Tech in Computer Science & Engineering (2025). I'm looking for an internship where I can ship real software and learn from people who do it well.
 
-- 🎓 B.Tech in Computer Science & Engineering (2025) — Ahalia School of Engineering and Technology, APJ Abdul Kalam Technological University, Kerala
-- 🌱 I'd rather be broadly capable than narrowly specialized — still building depth, one problem at a time
-- 📍 Based in Palakkad, Kerala, India
+Based in Palakkad, Kerala, India.
 
-### 🎯 Interests
+### Currently building
 
-- Tactical & strategic gaming
-- Car detailing and hands-on DIY
-- Geopolitical & maritime affairs
+**[Velora](https://github.com/vaishnavkk/velora)** is an Android speed-limit HUD for Kerala and Tamil Nadu roads. It's written in Kotlin and Jetpack Compose, resolves limits from OpenStreetMap and the statutory speed tables, keeps working offline through a cached road corridor, and shows the limit in a floating overlay on top of your navigation app.
 
----
+### Outside of code
 
-### 📫 Connect
-<!-- TODO: replace the email and LinkedIn placeholders below -->
+Tactical and strategic games, car detailing and hands-on DIY, geopolitical and maritime affairs.
 
-[![Email](https://img.shields.io/badge/Email-your.email%40example.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yourusername-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
+### GitHub
+
+<table>
+  <tr>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vaishnavkk&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4DD8E8&icon_color=4DD8E8&text_color=c9d1d9" />
+        <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=vaishnavkk&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0a7c8a&icon_color=0a7c8a&text_color=24292f" />
+      </picture>
+    </td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavkk&layout=compact&hide_border=true&bg_color=0d1117&title_color=4DD8E8&text_color=c9d1d9" />
+        <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavkk&layout=compact&hide_border=true&bg_color=ffffff&title_color=0a7c8a&text_color=24292f" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+### Connect
+
+<!-- TODO: replace the two placeholders below -->
+[Email](mailto:your.email@example.com) · [LinkedIn](https://linkedin.com/in/yourusername) · [ORCID](https://orcid.org/0009-0002-9987-3188)
