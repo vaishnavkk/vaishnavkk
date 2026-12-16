@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Vaishnav K K — M.Tech, AI & Software Engineering, CUSAT" width="100%" />
+<img src="header.svg" alt="Vaishnav K K — M.Tech, AI & Software Engineering, CUSAT" width="100%" />
 
 </div>
 
